@@ -13,7 +13,9 @@ const App = () => {
     e.preventDefault()
     const newuser = {name,role,img,description}
     setalluser(prev => [...prev,newuser])
-    console.log(alluser)
+  }
+  const deleteHandler =(deleteidx) =>{
+    setalluser(prev=>prev.filter((_,index)=>deleteidx!==index))
   }
   return (
     <div className='bg-black text-white min-h-screen'>
@@ -65,6 +67,7 @@ const App = () => {
                  name={val.name}
                  role={val.role}
                  description={val.description}
+                 delete = {()=>deleteHandler(idx)}
                />
       })}
       </div>

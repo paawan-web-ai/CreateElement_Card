@@ -5,7 +5,9 @@ const Card = (props) => {
    <div className='bg-white w-62 h-100 rounded-2xl overflow-hidden '>
       <div className='w-full h-full p-2 relative '>
          <div className='absolute top-4 right-5 cursor-pointer'>
-            <i className="ri-close-large-fill text-red-600 bg-white w-fit p-1 rounded-2xl"></i>
+            <i 
+             onClick={props.delete}
+            className="ri-close-large-fill text-red-600 bg-white w-fit p-1 rounded-2xl"></i>
          </div>
          <img className='h-full object-cover rounded-2xl' src={props.img} alt="" />
          <div className='absolute bottom-1.5  rounded-2xl left-2 right-2 
